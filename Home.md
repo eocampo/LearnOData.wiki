@@ -1,6 +1,7 @@
 Welcome to the LearnOData wiki!
 
 - [odata.org](http://www.odata.org/)
+- [OData blog](http://www.odata.org/blog/)
 - [OData Documentation in odata.org](http://www.odata.org/documentation/)
 - [OData Home en GitHub.io](http://odata.github.io/)
 - [OData Home en GitHub](https://github.com/Odata)
